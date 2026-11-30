@@ -5,24 +5,46 @@ public class Conto {
 	public double Versamento;
 	public double Interesse;
 	public double Prelievo;
-	public double ContoAggiornato1;
-	public double ContoAggiornato2;
+	public double ContoAggiornato;
 	
-	public void Conto1() {
-		System.out.println("Saldo iniziale: " + ContoIniziale + " euro");
-		System.out.println("Versamento: " + Versamento + " euro");
-		System.out.println("Saldo aggiornato: " + ContoAggiornato1 + " euro");
-		System.out.println("Prelievo: " + Prelievo + " euro");
-		System.out.println("Saldo aggiornato: " + ContoAggiornato2 + " euro");
-		System.out.println("Saldo con interesse del 3%: " + Interesse);
+	public void InizializzaConto() {
+		ContoAggiornato = ContoIniziale;
 	}
 	
-	public void Conto2() {
+	public void EffettuaVersamento() {
+		ContoAggiornato = ContoAggiornato + Versamento;
+	}
+	
+	public void EffettuaPrelievo() {
+		ContoAggiornato = ContoAggiornato - Prelievo;
+	}
+	
+	public void EffettuaInteresse() {
+		Interesse = ContoAggiornato + (ContoAggiornato / 100) * 3; 
+	}
+	
+	public void Conto1Versamento() {
+		System.out.println("Saldo iniziale: " + ContoIniziale + " euro");
+		System.out.println("Versamento: " + Versamento + " euro");
+		System.out.println("Saldo aggiornato: " + ContoAggiornato + " euro");
+	}
+	
+	public void Conto1Prelievo() {
+		System.out.println("Prelievo: " + Prelievo + " euro");
+		System.out.println("Saldo aggiornato: " + ContoAggiornato + " euro");
+		System.out.println("Saldo con interesse del 3%: " + Interesse);
+		System.out.println(" ");
+	}
+	
+	public void Conto2Prelievo() {
 		System.out.println("Saldo iniziale: " + ContoIniziale + " euro");
 		System.out.println("Prelievo: " + Prelievo + " euro");
-		System.out.println("Saldo aggiornato: " + ContoAggiornato1 + " euro");
+		System.out.println("Saldo aggiornato: " + ContoAggiornato + " euro");
+	}
+	
+	public void Conto2Versamento() {
 		System.out.println("Versamento: " + Versamento + " euro");
-		System.out.println("Saldo aggiornato: " + ContoAggiornato2 + " euro");
+		System.out.println("Saldo aggiornato: " + ContoAggiornato + " euro");
 		System.out.println("Saldo con interesse del 3%: " + Interesse);
 	}
 }
