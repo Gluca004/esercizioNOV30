@@ -9,42 +9,25 @@ public class Conto {
 	
 	public void InizializzaConto() {
 		ContoAggiornato = ContoIniziale;
+		System.out.println("Saldo iniziale: " + ContoIniziale + " euro");
+		
 	}
 	
 	public void EffettuaVersamento() {
 		ContoAggiornato = ContoAggiornato + Versamento;
+		System.out.println("Versamento: " + Versamento + " euro");
+		System.out.println("Saldo aggiornato: " + ContoAggiornato + " euro");
 	}
 	
 	public void EffettuaPrelievo() {
 		ContoAggiornato = ContoAggiornato - Prelievo;
+		System.out.println("Prelievo: " + Prelievo + " euro");
+		System.out.println("Saldo aggiornato: " + ContoAggiornato + " euro");
 	}
 	
 	public void EffettuaInteresse() {
 		Interesse = ContoAggiornato + (ContoAggiornato / 100) * 3; 
-	}
-	
-	public void Conto1Versamento() {
-		System.out.println("Saldo iniziale: " + ContoIniziale + " euro");
-		System.out.println("Versamento: " + Versamento + " euro");
-		System.out.println("Saldo aggiornato: " + ContoAggiornato + " euro");
-	}
-	
-	public void Conto1Prelievo() {
-		System.out.println("Prelievo: " + Prelievo + " euro");
-		System.out.println("Saldo aggiornato: " + ContoAggiornato + " euro");
-		System.out.println("Saldo con interesse del 3%: " + Interesse);
-		System.out.println(" ");
-	}
-	
-	public void Conto2Prelievo() {
-		System.out.println("Saldo iniziale: " + ContoIniziale + " euro");
-		System.out.println("Prelievo: " + Prelievo + " euro");
-		System.out.println("Saldo aggiornato: " + ContoAggiornato + " euro");
-	}
-	
-	public void Conto2Versamento() {
-		System.out.println("Versamento: " + Versamento + " euro");
-		System.out.println("Saldo aggiornato: " + ContoAggiornato + " euro");
 		System.out.println("Saldo con interesse del 3%: " + Interesse);
 	}
+	
 }

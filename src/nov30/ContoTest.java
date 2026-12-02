@@ -7,30 +7,24 @@ public class ContoTest {
 		primoConto = new Conto();
 		
 		primoConto.ContoIniziale = 1000.00;
-		primoConto.Versamento = 350.00;
-		primoConto.Prelievo = 700.00;
-		
 		primoConto.InizializzaConto();
+		primoConto.Versamento = 350.00;
 		primoConto.EffettuaVersamento();
-		primoConto.Conto1Versamento();
+		primoConto.Prelievo = 700.00;
 		primoConto.EffettuaPrelievo();
 		primoConto.EffettuaInteresse();
-		primoConto.Conto1Prelievo();
-
 		
 		Conto secondoConto;
 		secondoConto = new Conto();
 		
 		secondoConto.ContoIniziale = 2400.00;
-		secondoConto.Prelievo = 1200.00;
-		secondoConto.Versamento = 200.00;
-		
 		secondoConto.InizializzaConto();
+		secondoConto.Prelievo = 1200.00;
 		secondoConto.EffettuaPrelievo();
-		secondoConto.Conto2Prelievo();
+		secondoConto.Versamento = 200.00;
 		secondoConto.EffettuaVersamento();
 		secondoConto.EffettuaInteresse();
-		secondoConto.Conto2Versamento();
+
 	}
 
 }
